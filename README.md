@@ -43,8 +43,8 @@ I am a Computer Science student at the **University of Swat**, specializing in f
 | **Languages** | JavaScript (ES6+), TypeScript *(Learning)* |
 | **Frontend** | React, Next.js, Vite, Tailwind CSS, React Router |
 | **Backend** | Node.js, Express.js, JWT, RESTful APIs |
-| **Database** | MongoDB, MySQL, Sequelize ORM |
-| **Dev Tools** | Git, GitHub, Postman, Vercel |
+| **Database** | MongoDB, MySQL, Prisma |
+| **Dev Tools** | Git, GitHub, Postman, Vercel, Netflify |
 
 ---
 
@@ -55,10 +55,10 @@ I am a Computer Science student at the **University of Swat**, specializing in f
 * **Tech Stack**: MongoDB, Express,Next.js, Node.js, Tailwind CSS
 * **Links**: [Live Demo](https://feedback-dun-five.vercel.app/sign-in) · [GitHub Code](https://github.com/Abbas-shah10/feedback)
 
-#### 📂 **Project Name Two**
-* **Description**: A brief 1-2 sentence breakdown of what real-world problem this application solves.
-* **Tech Stack**: React, Node.js, MySQL, Sequelize
-* **Links**: [Live Demo](https://your-live-link.com) · [GitHub Code](https://github.com)
+#### 📂 **Cloudinary SaaS**
+* **Description**: To build a full-stack application that resizes and converts images for Facebook covers, Twitter (X), and Instagram using Next.js, Prisma, and Neon(PostgreSQL).
+* **Tech Stack**: React, Next.js, Node.js, PostgreSQL, Prisma, Clerk, Tailwind CSS, MagicUi
+* **Links**: [Live Demo]((https://cloudinary-app.netlify.app/home)) · [GitHub Code](https://github.com/Abbas-shah10/cloudinary-saas)
 
 ---
 
