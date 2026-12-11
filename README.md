@@ -58,7 +58,7 @@ I am a Computer Science student at the **University of Swat**, specializing in f
 #### 📂 **Cloudinary SaaS**
 * **Description**: To build a full-stack application that resizes and converts images for Facebook covers, Twitter (X), and Instagram using Next.js, Prisma, and Neon(PostgreSQL).
 * **Tech Stack**: React, Next.js, Node.js, PostgreSQL, Prisma, Clerk, Tailwind CSS, MagicUi
-* **Links**: [Live Demo]((https://cloudinary-app.netlify.app/home)) · [GitHub Code](https://github.com/Abbas-shah10/cloudinary-saas)
+* **Links**: [Live Demo](https://cloudinary-app.netlify.app/home) · [GitHub Code](https://github.com/Abbas-shah10/cloudinary-saas)
 
 ---
 
