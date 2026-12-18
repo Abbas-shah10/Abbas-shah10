@@ -40,7 +40,7 @@ I am a Computer Science student at the **University of Swat**, specializing in f
 
 | Category | Technologies |
 |----------|-------------|
-| **Languages** | JavaScript (ES6+), TypeScript *(Learning)* |
+| **Languages** | JavaScript (ES6+), TypeScript |
 | **Frontend** | React, Next.js, Vite, Tailwind CSS, React Router |
 | **Backend** | Node.js, Express.js, JWT, RESTful APIs |
 | **Database** | MongoDB, MySQL, Prisma |
